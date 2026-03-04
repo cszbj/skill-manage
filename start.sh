@@ -23,13 +23,31 @@ echo ""
 # 检查依赖
 echo -e "${YELLOW}[1/4]${NC} 检查依赖..."
 
-# 检查 Python (使用 miniconda3)
-PYTHON_CMD="/Users/lucifer/miniconda3/bin/python"
-if [ ! -f "$PYTHON_CMD" ]; then
-    echo -e "${RED}✗ Python 未找到: $PYTHON_CMD${NC}"
+# 查找 Python 命令
+PYTHON_CMD=""
+if [ -f "venv/bin/python" ]; then
+    # 优先使用虚拟环境
+    PYTHON_CMD="venv/bin/python"
+elif command -v python &> /dev/null; then
+    PYTHON_CMD="python"
+elif command -v python3 &> /dev/null; then
+    PYTHON_CMD="python3"
+else
+    echo -e "${RED}✗ 错误: 未找到 Python。请安装 Python 3.9+${NC}"
     exit 1
 fi
-echo -e "${GREEN}✓${NC} Python: $($PYTHON_CMD --version)"
+
+# 检查 Python 版本
+PYTHON_VERSION=$($PYTHON_CMD --version 2>&1 | awk '{print $2}')
+PYTHON_MAJOR=$(echo $PYTHON_VERSION | cut -d. -f1)
+PYTHON_MINOR=$(echo $PYTHON_VERSION | cut -d. -f2)
+
+if [ "$PYTHON_MAJOR" -lt 3 ] || ([ "$PYTHON_MAJOR" -eq 3 ] && [ "$PYTHON_MINOR" -lt 9 ]); then
+    echo -e "${RED}✗ 错误: Python 版本过低 ($PYTHON_VERSION)。需要 Python 3.9+${NC}"
+    exit 1
+fi
+
+echo -e "${GREEN}✓${NC} Python: $PYTHON_VERSION (路径: $PYTHON_CMD)"
 
 # 检查 Node.js
 if ! command -v node &> /dev/null; then
