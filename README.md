@@ -6,11 +6,15 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![Version](https://img.shields.io/badge/version-1.0.0-green.svg)](https://gitee.com/cszfs/skill-tool)
 
+[![Gitee stars](https://gitee.com/cszfs/skill-tool/badge/star.svg?theme=dark)](https://gitee.com/cszfs/skill-tool/stargazers)
+[![Gitee forks](https://gitee.com/cszfs/skill-tool/badge/fork.svg?theme=dark)](https://gitee.com/cszfs/skill-tool/members)
+[![Gitee issues](https://gitee.com/cszfs/skill-tool/badge/issues.svg?theme=dark)](https://gitee.com/cszfs/skill-tool/issues)
+
 ## 项目状态
 
 | 状态 | 说明 |
 |------|------|
-| 🚀 **版本** | v1.0 (dev-1.0) |
+| 🚀 **版本** | v1.0.0 (Release) |
 | 📅 **最后更新** | 2026-03-04 |
 | 🔄 **维护模式** | ✅ 积极维护 |
 | 🛡️ **安全** | ✅ 通过安全审计 |
