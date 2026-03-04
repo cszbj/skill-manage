@@ -196,7 +196,7 @@ Once the backend is running, you can do a system-level check for this skill:
 
 ## Documentation
 
-- 📚 [完整文档](PROJECT_STRUCTURE.md) - 项目结构和目录说明
+- 📚 [完整文档](docs/PROJECT_STRUCTURE.md) - 项目结构和目录说明
 - 🏗️ [系统架构](docs/ARCHITECTURE.md) - 详细架构文档
 - 🚀 [部署指南](docs/DEPLOYMENT.md) - Docker和传统部署
 - 🧪 [测试指南](docs/TESTING.md) - 单元测试和集成测试
