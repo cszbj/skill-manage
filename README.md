@@ -1,6 +1,32 @@
 # Enterprise Skill Runtime
 
-An enterprise-grade Skill Runtime system with LLM integration for building tool-calling agents.
+> 企业级技能运行时系统 - 用于构建工具调用代理的 LLM 集成框架
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
+[![Version](https://img.shields.io/badge/version-1.0.0-green.svg)](https://gitee.com/cszfs/skill-tool)
+
+## 项目状态
+
+| 状态 | 说明 |
+|------|------|
+| 🚀 **版本** | v1.0 (dev-1.0) |
+| 📅 **最后更新** | 2026-03-04 |
+| 🔄 **维护模式** | ✅ 积极维护 |
+| 🛡️ **安全** | ✅ 通过安全审计 |
+| 📜 **许可** | MIT License |
+
+### 维护声明
+
+本项目正在积极维护中。我们欢迎：
+- 🐛 Bug 报告
+- 💡 功能建议
+- 📝 文档改进
+- 🔧 代码贡献
+
+详见[贡献指南](CONTRIBUTING.md)和[安全政策](SECURITY.md)。
+
+---
 
 ## Features
 
@@ -222,4 +248,47 @@ skills/my_skill/
 
 ## License
 
-MIT
+MIT License
+
+详见 [LICENSE](LICENSE) 文件。
+
+---
+
+## 社区和支持
+
+### 🤝 贡献
+
+我们欢迎各种形式的贡献！请阅读：
+
+- 📖 [贡献指南](CONTRIBUTING.md) - 如何参与开发
+- 📜 [行为准则](CODE_OF_CONDUCT.md) - 社区行为规范
+- 🔒 [安全政策](SECURITY.md) - 安全漏洞报告流程
+
+### 📞 获取帮助
+
+如果您有任何问题或建议：
+
+- 📧 **Email**: 948827486@qq.com
+- 🌐 **Gitee**: https://gitee.com/cszfs/skill-tool
+- 📋 **Issues**: [提交问题或建议](https://gitee.com/cszfs/skill-tool/issues)
+
+### 📚 文档
+
+- 📖 [完整文档](PROJECT_STRUCTURE.md) - 项目结构和目录说明
+- 🏗️ [系统架构](docs/ARCHITECTURE.md) - 详细架构文档
+- 🚀 [部署指南](docs/DEPLOYMENT.md) - Docker和传统部署
+- 🧪 [测试指南](docs/TESTING.md) - 单元测试和集成测试
+- 📊 [分析报告](docs/reports/) - 项目分析报告
+
+### 🌟 致谢
+
+感谢所有为本项目做出贡献的开发者！
+
+---
+
+## 版权声明
+
+© 2026 Enterprise Skill Runtime. All rights reserved.
+
+本软件按"原样"提供，不提供任何形式的明示或暗示保证。
+详见 [LICENSE](LICENSE) 文件。
