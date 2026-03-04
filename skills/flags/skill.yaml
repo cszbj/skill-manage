@@ -1,0 +1,21 @@
+author: auto-generated
+dependencies: []
+description: Use when you need to check feature flag states, compare channels, or
+  debug why a feature behaves differently across release channels.
+license: Proprietary
+name: flags
+parameters:
+- description: 操作类型
+  enum:
+  - info
+  - create
+  name: action
+  required: true
+  type: string
+permissions:
+- actions:
+  - read
+  - write
+  resource: filesystem
+timeout: 60
+version: 1.0.0

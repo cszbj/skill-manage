@@ -1,0 +1,9 @@
+author: null
+dependencies: []
+description: 'Imported skill: docx'
+name: docx
+parameters: []
+permissions: []
+timeout: 30
+tools: []
+version: 1.0.0

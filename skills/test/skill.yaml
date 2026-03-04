@@ -1,0 +1,19 @@
+author: auto-generated
+dependencies: []
+description: Run tests for the React codebase with various channels and configurations.
+license: Proprietary
+name: test
+parameters:
+- description: 操作类型
+  enum:
+  - run_tests
+  name: action
+  required: true
+  type: string
+permissions:
+- actions:
+  - read
+  - write
+  resource: filesystem
+timeout: 60
+version: 1.0.0
