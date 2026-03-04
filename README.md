@@ -164,52 +164,60 @@ Once the backend is running, you can do a system-level check for this skill:
    - Click **Execute skill**
    - The result appears in the *Execution response* card, and the corresponding file under `docs/` will be created or updated.
 
+## Documentation
+
+- 📚 [完整文档](PROJECT_STRUCTURE.md) - 项目结构和目录说明
+- 🏗️ [系统架构](docs/ARCHITECTURE.md) - 详细架构文档
+- 🚀 [部署指南](docs/DEPLOYMENT.md) - Docker和传统部署
+- 🧪 [测试指南](docs/TESTING.md) - 单元测试和集成测试
+- 📊 [分析报告](docs/reports/) - 项目分析报告
+
+## Quick Start
+
+### 1. 环境设置
+
+```bash
+# 运行环境设置脚本
+./setup.sh
+
+# 或手动安装
+pip install -r requirements.txt
+cp .env.example .env
+# 编辑 .env 添加API密钥
+```
+
+### 2. 运行服务
+
+```bash
+# 启动所有服务（Web UI）
+./start.sh
+
+# 或使用命令行模式
+./run.sh --provider anthropic --interactive
+```
+
+### 3. Docker部署（推荐）
+
+```bash
+# 一键启动
+docker-compose up -d
+
+# 访问服务
+# 前端: http://localhost:5173
+# 后端: http://localhost:8000
+# API文档: http://localhost:8000/docs
+```
+
 ## Creating a New Skill
 
-Create a new directory under `/skills/`:
+See [测试指南](docs/TESTING.md) for detailed testing instructions.
 
-```
+Create a new directory under `skills/`:
+
+```bash
 skills/my_skill/
-  skill.yaml
-  handler.py
-```
-
-**skill.yaml**:
-```yaml
-name: my_skill
-version: 1.0.0
-description: My awesome skill
-author: Your Name
-timeout: 30
-parameters:
-  - name: input
-    type: string
-    required: true
-tools:
-  - name: do_something
-    description: Does something
-    parameters:
-      - name: arg1
-        type: string
-        required: true
-```
-
-**handler.py**:
-```python
-class MySkillHandler:
-    def __init__(self, config=None):
-        self.config = config or {}
-
-    async def execute(self, parameters, context=None):
-        # Main skill logic
-        return {"success": True, "data": ...}
-
-    async def do_something(self, arg1):
-        # Tool method
-        return {"result": ...}
-
-    def get_tools(self):
-        return {"do_something": self.do_something}
+├── skill.yaml      # Skill definition
+└── handler.py      # Implementation
 ```
 
 ## License
